@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive floodplain demonstrations</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px; font-family: Arial, sans-serif; color: #17384a; background: #fff; }
+  h1 { font-size: 1.4rem; margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .panel { min-width: 0; border: 1px solid #cbd8dc; border-radius: 8px; overflow: hidden; }
+  .panel h2 { font-size: 1rem; margin: 0; padding: 12px; background: #e9f5f2; }
+  iframe { display: block; width: 100%; height: 620px; border: 0; }
+  @media (max-width: 850px) { .grid { grid-template-columns: 1fr; } iframe { height: 580px; } }
+</style>
+</head>
+<body>
+<h1>Interactive Floodplain Demonstrations</h1>
+<div class="grid">
+  <section class="panel"><h2>Demonstration 1</h2><iframe src="Floodplain_Demo.html" title="Floodplain demonstration one" loading="eager"></iframe></section>
+  <section class="panel"><h2>Demonstration 2</h2><iframe src="SECOND_DEMO.html" title="Floodplain demonstration two" loading="eager"></iframe></section>
+</div>
+</body>
+</html>
